@@ -60,6 +60,12 @@ p{margin:0}
   background:radial-gradient(closest-side,rgba(245,158,11,.30),rgba(245,158,11,.08) 60%,transparent);filter:blur(30px);z-index:0;pointer-events:none}
 .shot{position:relative;z-index:1;border-radius:var(--r);border:1px solid var(--line);box-shadow:0 30px 80px -30px rgba(0,0,0,.8)}
 .hero .shot{max-width:min(100%,520px)}
+.device{position:relative;z-index:1;display:block;height:auto;max-width:100%;margin:0 auto;filter:drop-shadow(0 34px 46px rgba(0,0,0,.55))}
+.hero .device{max-width:min(100%,560px)}
+.card-shot .device{max-width:min(100%,300px)}
+.band .split .media .device{max-width:min(100%,520px)}
+.media.narrow .device{max-width:min(100%,340px)}
+.focus-grid .card-shot .device{max-width:min(100%,320px)}
 .media.narrow .shot{max-width:min(100%,360px)}
 .band .split .media .shot{max-width:min(100%,520px)}
 .band .split .media.narrow .shot{max-width:min(100%,340px)}
